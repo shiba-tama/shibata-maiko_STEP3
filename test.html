@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+    <link rel="stylesheet" href="step3.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div id="header">
+        <h2>世界一甘いお店</h2>
+      </div>
+      <div class="container">
+        <div id="aside">
+          <ul>
+            <li><a href="#">トップ</a></li>
+            <li><a href="#">新着情報</a></li>
+            <li><a href="#">おすすめのスイーツ</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+          </ul>
+        </div>
+        <div id="main">
+          <form action="#" method="post">
+            <table>
+              <tr>
+                <th>お名前</th>
+                <td>
+                  <input type="text" name="name" size="40" maxlength="40" />
+                </td>
+              </tr>
+              <tr>
+                <th>お近くのお店</th>
+                <td>
+                  <select>
+                    <option>北海道・東北</option>
+                    <option>関東</option>
+                    <option>中部</option>
+                    <option>関西</option>
+                    <option>中国・四国</option>
+                    <option>九州・沖縄</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th>電話</th>
+                <td>
+                  <input type="text" name="phone" size="40" maxlength="40" />
+                </td>
+              </tr>
+              <tr>
+                <th>電話番号</th>
+                <td>
+                  <input type="text" name="tel" size="40" maxlength="40" />
+                </td>
+              </tr>
+              <tr>
+                <th>メールアドレス</th>
+                <td>
+                  <input type="text" name="email" size="40" maxlength="40" />
+                </td>
+              </tr>
+              <tr>
+                <th>お問い合わせ種別</th>
+                <td>
+                  <input
+                    type="radio"
+                    name="q1"
+                    value="商品について"
+                  />商品について
+                  <input
+                    type="radio"
+                    name="q1"
+                    value="従業員について"
+                  />従業員について
+                </td>
+              </tr>
+              <tr>
+                <th>お問い合わせ内容</th>
+                <td>
+                  <textarea
+                    name="description"
+                    rows="5"
+                    cols="30"
+                    placeholder="詳細を入力してください"
+                  ></textarea>
+                </td>
+              </tr>
+            </table>
+            <br />
+            <div class="sample01">
+              <button type="submit">送信</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div id="footer"></div>
+    </div>
+  </body>
+</html>
